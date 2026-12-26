@@ -8,7 +8,7 @@ Route::get('/user', function (Request $request) {
     return $request->user();
 })->middleware('auth:sanctum');
 // CRUD API REST USER
-route::get("/user",[UserController::class, "index"]);
+route::get("/user",UserController::class);
 route::post("/user",[UserController::class, "create"]);
 route::get("/user/{id}",[UserController::class, "show"]);
 route::put("/user/{id}",[UserController::class, "update"]);

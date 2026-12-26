@@ -2,14 +2,18 @@
 
 namespace App\Http\Controllers;
 
+use App\Traits\ApiResponse;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
 
 class UserController extends Controller
 {
-    public function index():JsonResponse
+    use ApiResponse;
+
+    public function __invoke():JsonResponse
     {
-        return response()->json(["status" => "OK", "app" => "User Api"]);
+        return $this->successResponse(data: ["status" => "OK", "app" => "User Api"], message: "Login in");
+        //return response()->json(["status" => "OK", "app" => "User Api"]);
     }
 
     public function create(Request $request){
