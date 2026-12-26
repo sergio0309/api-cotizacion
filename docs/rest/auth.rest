@@ -1,0 +1,19 @@
+### login
+POST http://127.0.0.1:8000/api/v1/auth/login
+Accept: application/json
+Content-Type: application/json
+
+{
+    "email": "sergio@gmail.com",
+    "password":"0123456"
+}
+
+###perfil
+GET http://127.0.0.1:8000/api/v1/auth/profile
+Accept: application/json
+Authorization: Bearer 2|SwI5mHiJnLSjM7Gkd1CLjJoPrQIGDM2yM9PFax0M29225cc0
+
+###salir
+POST http://127.0.0.1:8000/api/v1/auth/logout
+Accept: application/json
+Authorization: Bearer 2|SwI5mHiJnLSjM7Gkd1CLjJoPrQIGDM2yM9PFax0M29225cc0
