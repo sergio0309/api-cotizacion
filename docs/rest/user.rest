@@ -6,12 +6,12 @@ Accept: application/json
 Content-Type: application/json
 
 {
-    "ci": "01111",
-    "name": "sergio",
+    "ci": "0000",
+    "name": "admin",
     "first_surname": "rodriguez",
     "second_surname": "aramayo",
-    "email": "sergio@gmail.com",
-    "password": "0123456"
+    "email": "admin@gmail.com",
+    "password": "123456"
 }
 
 ### MOSTRAR
